@@ -2,6 +2,8 @@ name: Android trackpad build
 
 on:
   workflow_dispatch:
+  push:
+    branches: [trackpad-fix]
 
 permissions:
   contents: read
